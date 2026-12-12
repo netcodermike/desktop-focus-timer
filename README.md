@@ -13,6 +13,7 @@ First-release learning implementation, with explicit scope below. This is one in
 - 25-minute focus and 5-minute break defaults.
 - Adjustable 1–180 minute focus and 1–60 minute break periods.
 - Pause/resume, reset, and persistent completed-session count.
+- Progress bar for the active focus or break phase.
 - Phase completion sound and window activation.
 
 ## Requirements
@@ -33,7 +34,7 @@ Commands run from the repository root. Lines marked for a particular operating s
 
 ## Example workflow
 
-Set focus and break to one minute, apply durations/reset, and start. Pause partway through, wait, and resume; paused time should not consume the countdown. At completion verify the break phase appears and completed count increments. Start the break explicitly.
+Set focus and break to one minute, apply durations/reset, and start. Pause partway through, wait, and resume. The countdown and progress bar stay fixed while paused. At completion verify the break phase appears and completed count increments. Start the break explicitly.
 
 ## Architecture, configuration, and data
 
